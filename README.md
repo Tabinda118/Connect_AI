@@ -228,17 +228,6 @@ The application includes:
 * Search
 * AI-powered unique functionality
 
-## Screenshots
-
-Screenshots of the application will be added here to showcase the main screens and functionality.
-
-Recommended screenshots:
-
-1. Login / Authentication
-2. Home / Conversations
-3. Chat Screen
-4. Profile / Settings
-5. AI Assistant
 
 ## Project Status
 
